@@ -1,0 +1,28 @@
+# Node
+backend/node_modules/
+backend/.env
+
+# Gradle
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/local.properties
+*.iml
+
+# iOS
+mobile/ios/*.xcworkspace
+mobile/ios/Pods/
+*.xcuserdata
+DerivedData/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output (keep the binaries we explicitly generate)
+# build/*.exe and build/*.apk are tracked
